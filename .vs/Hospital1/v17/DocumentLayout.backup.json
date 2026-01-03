@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\sellerdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:sellerdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:admin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\hospital1.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:hospital1.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\sellerdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:sellerdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:admindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|c:\\users\\asus\\onedrive\\desktop\\hospital\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DC8FAEED-1C14-4598-BC36-10267F196856}|Hospital1.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.vb",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Login.vb",
+              "RelativeDocumentMoniker": "Login.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Login.vb",
+              "RelativeToolTip": "Login.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-25T10:20:49.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "adminDashboard.vb",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\adminDashboard.vb",
+              "RelativeDocumentMoniker": "adminDashboard.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\adminDashboard.vb",
+              "RelativeToolTip": "adminDashboard.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-25T08:45:49.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admin.vb",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Admin.vb",
+              "RelativeDocumentMoniker": "Admin.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Admin.vb",
+              "RelativeToolTip": "Admin.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAADgvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-18T06:21:10.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Admin.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Admin.vb",
+              "RelativeDocumentMoniker": "Admin.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Admin.vb [Design]",
+              "RelativeToolTip": "Admin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-18T06:19:19.698Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sellerdashboard.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Sellerdashboard.vb",
+              "RelativeDocumentMoniker": "Sellerdashboard.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Sellerdashboard.vb [Design]",
+              "RelativeToolTip": "Sellerdashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-10T16:54:22.731Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Login.vb",
+              "RelativeDocumentMoniker": "Login.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Login.vb [Design]",
+              "RelativeToolTip": "Login.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-10T16:54:02.192Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "adminDashboard.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\adminDashboard.vb",
+              "RelativeDocumentMoniker": "adminDashboard.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\adminDashboard.vb [Design]",
+              "RelativeToolTip": "adminDashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-18T06:19:41.959Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sellerdashboard.vb",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Sellerdashboard.vb",
+              "RelativeDocumentMoniker": "Sellerdashboard.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Sellerdashboard.vb",
+              "RelativeToolTip": "Sellerdashboard.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-18T06:16:26.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Form1.vb [Design]",
+              "RelativeToolTip": "Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-16T07:01:15.174Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Hospital1",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Hospital1.vbproj",
+              "RelativeDocumentMoniker": "Hospital1.vbproj",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Hospital1.vbproj",
+              "RelativeToolTip": "Hospital1.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2025-12-10T17:01:18.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAAAcAAABAAAAAAIA9wAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-29T18:19:49.949Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

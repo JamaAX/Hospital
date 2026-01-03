@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "16Q7H52wZ/I=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Hospital1.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\asus\\.nuget\\packages\\runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\runtime.win-x64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\runtime.win-x86.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\system.data.sqlclient\\4.9.0\\system.data.sqlclient.4.9.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Hospital1.vbproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\asus\\OneDrive\\Desktop\\Hospital\\Hospital1.vbproj",
+      "targetGraphs": []
+    }
+  ]
+}
